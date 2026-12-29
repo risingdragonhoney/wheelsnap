@@ -19,17 +19,23 @@
 <h2>Common questions</h2>
 <h3>Permission to change the wheel direction</h3>
 <p>WheelSnap uses this permission only to change the mouse wheel direction. It never reads the contents of other apps, your photos, your passwords, or your browsing history.</p>
+<p>The name of the permission and the steps depend on your macOS version. To check your version, choose Apple menu &gt; About This Mac.</p>
+<p>On any version, first choose a direction on the Mouse tab in WheelSnap Settings, then click “Allow…”. When System Settings opens, follow the steps for your macOS version.</p>
+<h4>macOS 27.3 or later: “System &amp; App Protection Override”</h4>
 <ol>
-<li>In WheelSnap Settings, choose a direction on the Mouse tab, then click “Allow…”.</li>
-<li>In “System &amp; App Protection Override” in System Settings, click “+” below the list and choose WheelSnap.</li>
+<li>Click “+” below the list and choose WheelSnap.</li>
 <li>Click “Choose Apps”, choose the apps where you want to change the direction, and set each one to “Always”. It does not work with “Ask First”.</li>
+<li>Return to WheelSnap. It reopens by itself and applies the permission.</li>
 </ol>
-<p>To change it in all apps, click “Override System Protections” in step 3 instead, review each item, and allow access. macOS shows a strong warning, so please read it before you continue.</p>
-<p>On macOS 27.2 or earlier, turn on WheelSnap in System Settings &gt; Privacy &amp; Security &gt; “Device Control and Data Access” or “Accessibility”.</p>
+<p>To change it in all apps, click “Override System Protections” in step 2 instead, review each item, and allow access. macOS shows a strong warning, so please read it before you continue.</p>
+<h4>macOS 27.0 to 27.2: “Device Control and Data Access”</h4>
+<p>Turn on WheelSnap in the list. The direction changes in all apps.</p>
+<h4>macOS 14 to 26: “Accessibility”</h4>
+<p>Turn on WheelSnap in the list. The direction changes in all apps.</p>
 <h3>A mark with a black background appears in the menu bar</h3>
 <p>On macOS 27.3 or later, macOS uses this mark (stacked squares with an arrow) to show that an app with this permission is active. If it bothers you, go to System Settings &gt; Privacy &amp; Security &gt; “System &amp; App Protection Override”, click “ⓘ” next to WheelSnap, and turn off “Live Activity”. The black background goes away and only a small mark remains.</p>
 <h3>The scrolling direction does not change</h3>
-<p>Click the menu bar icon, choose “Settings…”, and check the direction and the permission status on the Mouse tab. If it says “Chosen Apps Only”, click “ⓘ” next to WheelSnap in the list in System Settings, and check that the app you want is there and set to “Always”. If it is and the direction still does not change, click “Reopen” on the Mouse tab.</p>
+<p>Click the menu bar icon, choose “Settings…”, and check the direction and the permission status on the Mouse tab. If it says “Not Allowed”, follow the steps in “Permission to change the wheel direction” above. If it says “Chosen Apps Only” on macOS 27.3 or later, click “ⓘ” next to WheelSnap in the list in System Settings, and check that the app you want is there and set to “Always”. If it is and the direction still does not change, click “Reopen” on the Mouse tab.</p>
 <h3>Screenshots do not work</h3>
 <p>Go to System Settings &gt; Privacy &amp; Security &gt; “Screen &amp; System Audio Recording” (sometimes shown as “Screen Recording”), turn on WheelSnap, then reopen WheelSnap. macOS may ask you to confirm this permission again. WheelSnap never records audio.</p>
 <h3>Nothing happens when I press a function key</h3>
